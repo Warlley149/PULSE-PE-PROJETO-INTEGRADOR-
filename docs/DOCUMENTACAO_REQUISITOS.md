@@ -6,7 +6,7 @@
 **API em Produção (Render / Swagger):** https://pulse-pe-api.onrender.com/docs
 
 **Integrantes do Grupo:**  
-Aylton Oliveira Silva • Bruno Cauã Dias Ramos • Charles Kauã Santana Barbosa • Luíza de Deus Araújo • Matheus Oliveira Lima da Silva • Pedro Jonatha Santos Martins da Silva • Warlley dos Santos Tenório
+Aylton Oliveira Silva • Bruno Cauã Dias Ramos • Charles Kauã Santana Barbosa • Luíza de Deus Araújo • Matheus Oliveira Lima da Silva • Pedro Jonatha Santos Martins da Silva • Warlley dos Santos Tenório • João Victor Moura Braga Peretti
 
 ---
 
